@@ -1,25 +1,24 @@
-# Elio's Homebrew Tap
+# 盏 · Fill
 
-Official Homebrew Tap for [Tokenfield](https://github.com/Eliomoss/tokenfield) (Apple Silicon, macOS 14+).
+在 Mac 菜单栏看 AI 编程进度、剩余额度和 API 花费。适用于 Apple 芯片和 macOS 14 或更新版本。
 
-## Install Tokenfield
+[官网与演示](https://runezyq.github.io/fill/)　[源码](https://github.com/Runezyq/fill)　[下载及校验值](https://github.com/Runezyq/fill/releases/tag/v1.0.0)　[旧版迁移](https://github.com/Runezyq/fill/blob/main/docs/MIGRATION.md)
 
-```bash
-brew install --cask eliomoss/tap/tokenfield
+## 安装
+
+```sh
+brew install --cask runezyq/tap/fill
 ```
 
-> On Homebrew 7+, if prompted about an untrusted third-party tap, run `brew trust eliomoss/tap` once first.
+**1.0.0（Build 23）** 使用本机临时签名，未经 Apple 公证。用过旧版请先备份账本、保留原应用，核对迁移后再清理。安装包与 GitHub Releases 一致，Homebrew 会核对 SHA‑256。
 
-## Upgrade
+## 更新
 
-```bash
-brew upgrade --cask eliomoss/tap/tokenfield
+```sh
+brew update
+brew upgrade --cask runezyq/tap/fill
 ```
 
-## First-Launch Note
+## English
 
-Open-source builds of Tokenfield are ad-hoc signed (not notarized with Apple). If macOS warns on first launch, open **System Settings → Privacy & Security → Open Anyway**, or run:
-
-```bash
-xattr -dr com.apple.quarantine "/Applications/额度终端.app"
-```
+[Fill](https://runezyq.github.io/fill/?lang=en) shows AI coding activity, quota resets and API costs in your Mac menu bar. Requires Apple silicon and macOS 14 or later. This release is ad hoc signed and has not been notarized by Apple. Keep your old installation and export its ledger before switching. See [migration](https://github.com/Runezyq/fill/blob/main/docs/MIGRATION.md#before-you-switch) and [checksums](https://github.com/Runezyq/fill/releases/tag/v1.0.0).
