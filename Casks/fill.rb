@@ -1,6 +1,6 @@
 cask "fill" do
-  version "1.0.3"
-  sha256 "8c420079e05def167c614ec06b557acb0441a7ee8edbb4abb522a91aac897ea0"
+  version "1.0.4"
+  sha256 "7d7d5a0066e838c2fe23c93291cdc927e1b28cff13d6cc471f7929cf5bea153e"
 
   url "https://github.com/Runezyq/fill/releases/download/v#{version}/Fill-#{version}-macOS-arm64.dmg"
   name "Fill"
